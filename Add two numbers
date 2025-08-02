@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mini Project</title>
+    </head>
+    <body class="all">
+    <center>
+        <p class="heading">
+            Add Two Numbers
+        </p>
+
+        <input class="box1" id="box1" placeholder="Enter the Number">
+        <input class="box2"id="box2"  placeholder="Enter the Number" >
+        <button class="button" onclick="resultbutton()">ADD</button>
+        <p class="result"id="result">Result</p>
+        <button  onclick="restartbutton()">Restart</button>
+    </center>
+    </body>
+    <style>
+        .box1,.box2,.button{
+            border-radius: 3px;
+            border-color: white;
+            height: 20px;
+        }
+
+        .button{
+          
+            height: 25px;
+        }
+      
+        .heading{
+            color: white;
+            font-size: 40px;
+
+        }
+        .all{
+            background-color: black;
+        }
+        .result{
+            color: white;
+            font-size: large;
+            
+        }
+    </style>
+</html>
+<script>
+     var  firstbox=document.ElementById("box1")
+     var secondbox=document.ElementById("box2")
+     var answer=document.ElementById("result")
+    var New=document.getElementById("newbutton")
+
+     function resultbutton()
+     {
+        var firstboxvalue=Number(box1.value)
+          var secondboxvalue=Number(box2.value)
+
+        var total=(firstboxvalue+secondboxvalue)
+            result.textContent=total
+     }
+
+     function restartbutton()
+     {
+        location.reload();
+     }
+
+</script>
